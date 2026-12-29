@@ -1,0 +1,258 @@
+[theme]
+name = "Instar"
+description = "A silk moth, and one beam of light"
+mode = "dark"
+
+[colors]
+accent = "#ffd074"
+selection = "#6b1a2c"
+muted = "#a8707a"
+background = "#18050d"
+dark_background = "#120309"
+darker_background = "#080307"
+lighter_background = "#2b0914"
+foreground = "#fff1de"
+dark_foreground = "#f4a8af"
+red = "#ff7a6b"
+yellow = "#ffd074"
+orange = "#f5a35c"
+green = "#c9c47a"
+cyan = "#e8c9a8"
+blue = "#f4a8af"
+magenta = "#e58aa5"
+brown = "#b8763e"
+bright_red = "#ff9a8c"
+bright_yellow = "#ffe0a0"
+bright_green = "#dcd896"
+bright_cyan = "#f5ddc2"
+bright_blue = "#ffc4c9"
+bright_magenta = "#f5a8bd"
+light_foreground = "#fff1de"
+bright_foreground = "#fff1de"
+
+[hyprland]
+gaps_in = 6
+gaps_out = 14
+border_size = 1
+rounding = 12
+active_border = "#ffd074"
+inactive_border = "#be646f"
+active_opacity = 1.0
+inactive_opacity = 1.0
+
+[hyprland.shadow]
+enabled = true
+range = 40
+render_power = 3
+offset = [0, 14]
+color = "#080307cc"
+
+[windows.titlebar]
+height = 38
+color = "#2b0914"
+image = "titlebar/bar.svg"
+image_inactive = "titlebar/bar-inactive.svg"
+icon = false
+title = true
+font = "Instar Serif"
+font_size = 16
+align = "center"
+text_color = "#ffd074"
+text_color_inactive = "#f4a8af"
+padding = 16
+button_padding = 8
+buttons = [{ action = "close", side = "right", size = 14, image = "titlebar/close.svg", image_hover = "titlebar/close-hover.svg" }]
+
+[bar]
+position = "top"
+background = "opaque"
+left = [{ id = "omarchy.menu", mark = "theme", mark_size = 26 }, "omarchy.workspaces"]
+center = [{ id = "omarchy.clock", format = "ddd  HH:mm", format_alt = "d MMMM yyyy" }]
+right = [
+  "omarchy.indicators",
+  "omarchy.tray",
+  "omarchy.camera",
+  "omarchy.keyboard-layout",
+  "omarchy.system-update",
+  "omarchy.agents",
+  "omarchy.bluetooth",
+  "omarchy.audio",
+  "omarchy.network",
+  { id = "omarchy.power", show_percentage = true },
+]
+
+[dock]
+visibility = "off"
+
+[desktop]
+side = "off"
+
+[lock]
+layout = "corner"
+blur = false
+
+[terminal]
+font = "Instar Mono"
+
+[shell.font]
+family = "Instar Serif"
+file = "InstarSerif.ttf"
+base_size = 14
+
+[shell.bar]
+icon_file = "instar-icons.ttf"
+background = "#18050d"
+background_alpha = 1.0
+text = "#fff1de"
+active = "#ff7a6b"
+scale_with_font = false
+size_horizontal = 32
+size_vertical = 34
+border = "#6e3040"
+border_width = "0 0 1 0"
+
+[shell.hyprland]
+active_border = "#be646f"
+active_border_foreground = "#be646f"
+
+[shell.controls]
+normal_color = "#fff1de"
+normal_fill_alpha = 0
+normal_border = "#be646f"
+normal_border_width = 1
+normal_border_alpha = 0.35
+hover_cursor_color = "#fff1de"
+hover_cursor_fill_alpha = 0.1
+hover_cursor_border = "#be646f"
+hover_cursor_border_width = 1
+hover_cursor_border_alpha = 0.6
+focus_color = "#fff1de"
+focus_fill_alpha = 0.1
+focus_border = "#be646f"
+focus_border_width = 1
+focus_border_alpha = 1.0
+selected_color = "#18050d"
+selected_background = "#ffd074"
+selected_border = "#ffd074"
+selected_border_width = 0
+selected_border_alpha = 1.0
+pressed_fill_alpha = 0.2
+field_border = "#be646f"
+field_focus_border = "#ffd074"
+selection_color = "#ffd074"
+selection_fill_alpha = 0.35
+
+[shell.popups]
+background = "#2b0914"
+background_alpha = 1.0
+text = "#fff1de"
+border = "#be646f"
+border_width = 1
+border_alpha = 1.0
+shadow_color = "#080307"
+shadow_alpha = 0.7
+shadow_blur = 48
+shadow_offset_y = 16
+
+[shell.tooltip]
+background = "#2b0914"
+background_alpha = 1.0
+text = "#fff1de"
+border = "#be646f"
+border_width = 1
+border_alpha = 1.0
+
+[shell.notifications]
+background = "#460818"
+background_alpha = 1.0
+text = "#fff1de"
+border = "#be646f"
+border_width = 1
+border_alpha = 1.0
+shadow_color = "#080307"
+shadow_alpha = 0.7
+shadow_blur = 48
+shadow_offset_y = 16
+countdown = "#ffd074"
+
+[shell.menu]
+background = "#460818"
+background_alpha = 1.0
+text = "#fff1de"
+border = "#ffd074"
+border_width = 1
+border_alpha = 1.0
+shadow_color = "#080307"
+shadow_alpha = 0.7
+shadow_blur = 48
+shadow_offset_y = 16
+scrim = "#000000"
+scrim_alpha = 0
+selected_background = "#ffd074"
+selected_background_alpha = 1.0
+selected_text = "#18050d"
+selected_border = "#ffd074"
+selected_border_width = 0
+selected_border_alpha = 1.0
+
+[shell.launcher]
+background = "#460818"
+background_alpha = 1.0
+text = "#fff1de"
+border = "#ffd074"
+border_width = 1
+border_alpha = 1.0
+shadow_color = "#080307"
+shadow_alpha = 0.7
+shadow_blur = 48
+shadow_offset_y = 16
+scrim = "#000000"
+scrim_alpha = 0
+selected_background = "#ffd074"
+selected_background_alpha = 1.0
+selected_text = "#18050d"
+selected_border = "#ffd074"
+selected_border_width = 0
+selected_border_alpha = 1.0
+
+[shell.dictation]
+shape = "wave"
+colors = "#ffd074 #f4a8af #be646f"
+
+[shell.polkit]
+background = "#2b0914"
+background_alpha = 1.0
+text = "#fff1de"
+border = "#be646f"
+border_width = 1
+border_alpha = 1.0
+shadow_color = "#080307"
+shadow_alpha = 0.7
+shadow_blur = 48
+shadow_offset_y = 16
+border_error = "#ff7a6b"
+text_error = "#ff7a6b"
+scrim = "#000000"
+scrim_alpha = 0.3
+accent = "#ffd074"
+
+[shell.lock]
+background = "#2b0914"
+background_alpha = 1.0
+text = "#fff1de"
+placeholder = "#f4a8af"
+text_error = "#ff7a6b"
+border = "#be646f"
+border_active = "#ffd074"
+border_error = "#ff7a6b"
+border_width = 1
+border_alpha = 1.0
+selection = "#ffd074"
+selection_alpha = 0.45
+
+[shell.image_picker]
+text = "#fff1de"
+selected_border = "#ffd074"
+selected_border_alpha = 1.0
+unselected_border = "#be646f"
+unselected_border_alpha = 0.4
