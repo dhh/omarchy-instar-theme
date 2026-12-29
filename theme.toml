@@ -66,7 +66,7 @@ buttons = [{ action = "close", side = "right", size = 14, image = "titlebar/clos
 [bar]
 position = "top"
 background = "opaque"
-left = [{ id = "omarchy.menu", mark = "theme", mark_size = 26 }, "omarchy.workspaces"]
+left = [{ id = "omarchy.menu", mark = "theme", mark_size = 26 }, { id = "omarchy.workspaces", image = "marks/used.svg", image_active = "marks/active.svg", image_empty = "marks/empty.svg", image_size = 11 }]
 center = [{ id = "omarchy.clock", format = "ddd  HH:mm", format_alt = "d MMMM yyyy" }]
 right = [
   "omarchy.indicators",
@@ -86,6 +86,16 @@ visibility = "off"
 
 [desktop]
 side = "off"
+widgets = [
+  { id = "clock", position = "bottom-left", offset = [56, 78], size = 104, format = "HH:mm", font = "InstarItalic.ttf", color = "accent" },
+  { id = "date", position = "bottom-left", offset = [62, 48], size = 20, color = "dark_foreground" },
+]
+
+[notifications]
+position = "top-left"
+
+[osd]
+position = "bottom"
 
 [lock]
 layout = "corner"
@@ -176,6 +186,12 @@ shadow_offset_y = 16
 countdown = "#ffd074"
 
 [shell.menu]
+art = "art/moth.svg"
+art_height = 58
+frame_image = "art/frame.svg"
+frame_size = 14
+frame_slice = 28
+frame_repeat = 8
 background = "#460818"
 background_alpha = 1.0
 text = "#fff1de"
