@@ -89,6 +89,7 @@ side = "off"
 widgets = [
   { id = "clock", position = "bottom-left", offset = [56, 78], size = 104, format = "HH:mm", font = "InstarItalic.ttf", color = "accent" },
   { id = "date", position = "bottom-left", offset = [62, 48], size = 20, color = "dark_foreground" },
+  { id = "playing", position = "bottom-left", offset = [62, 214], size = 20, font = "InstarItalic.ttf", color = "dark_foreground" },
 ]
 
 [notifications]
@@ -141,10 +142,10 @@ focus_fill_alpha = 0.1
 focus_border = "#be646f"
 focus_border_width = 1
 focus_border_alpha = 1.0
-selected_color = "#18050d"
-selected_background = "#ffd074"
+selected_color = "#ffd074"
+selected_fill_alpha = 0.3
 selected_border = "#ffd074"
-selected_border_width = 0
+selected_border_width = 1
 selected_border_alpha = 1.0
 pressed_fill_alpha = 0.2
 field_border = "#be646f"
@@ -153,6 +154,10 @@ selection_color = "#ffd074"
 selection_fill_alpha = 0.35
 
 [shell.popups]
+frame_image = "art/frame-panel.svg"
+frame_size = 14
+frame_slice = 28
+frame_repeat = 8
 background = "#2b0914"
 background_alpha = 1.0
 text = "#fff1de"
@@ -173,6 +178,10 @@ border_width = 1
 border_alpha = 1.0
 
 [shell.notifications]
+frame_image = "art/frame-menu.svg"
+frame_size = 14
+frame_slice = 28
+frame_repeat = 8
 background = "#460818"
 background_alpha = 1.0
 text = "#fff1de"
@@ -188,7 +197,7 @@ countdown = "#ffd074"
 [shell.menu]
 art = "art/moth.svg"
 art_height = 58
-frame_image = "art/frame.svg"
+frame_image = "art/frame-menu.svg"
 frame_size = 14
 frame_slice = 28
 frame_repeat = 8
@@ -212,6 +221,10 @@ selected_border_width = 0
 selected_border_alpha = 1.0
 
 [shell.launcher]
+frame_image = "art/frame-menu.svg"
+frame_size = 14
+frame_slice = 28
+frame_repeat = 8
 background = "#460818"
 background_alpha = 1.0
 text = "#fff1de"
@@ -236,6 +249,10 @@ shape = "wave"
 colors = "#ffd074 #f4a8af #be646f"
 
 [shell.polkit]
+frame_image = "art/frame-panel.svg"
+frame_size = 14
+frame_slice = 28
+frame_repeat = 8
 background = "#2b0914"
 background_alpha = 1.0
 text = "#fff1de"
@@ -253,6 +270,10 @@ scrim_alpha = 0.3
 accent = "#ffd074"
 
 [shell.lock]
+frame_image = "art/frame-panel.svg"
+frame_size = 14
+frame_slice = 28
+frame_repeat = 8
 background = "#2b0914"
 background_alpha = 1.0
 text = "#fff1de"
